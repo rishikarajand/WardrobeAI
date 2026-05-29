@@ -5,7 +5,7 @@ function App() {
   return (
     <div className="min-h-screen bg-[#FFEAEA] p-10">
       <h1 className="text-5xl font-bold text-[#748DAE] mb-12">
-        ClosetIQ
+        WardrobeAI
       </h1>
 
       <ClothingSlider
